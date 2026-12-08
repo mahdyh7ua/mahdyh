@@ -39,6 +39,7 @@ miresam be arezom name: Build Info Generator
 
 
 vcnkfdcxnv
+خدایا شکرت برای همه جی
 خدایا شکرت برای همه جی 
 njvjkdxfnv 
 kvfnmkfldv
