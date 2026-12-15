@@ -36,6 +36,9 @@ njvjkdxfnv
 kvfnmkfldv
 njnknn
 
+خدایا دستم بگیر 
+خدایا موفق بشم ذوق داشته باشم
+خدایا منو به تموم خواسته هام برسون 
 miresam be arezom name: Build Info Generator
 
 
