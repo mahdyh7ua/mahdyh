@@ -119,6 +119,7 @@ khanvadm mibarm
 khoda havasesh behem hast
 mahdyh ya ali bego kam nayar
 vghvjho talasht kon khoda havasesh hastnkfdcxnvcnkfdcxnv
+khodaya sjokrt
 njvjkdxfnv 
 kvfnmkfldv
 
